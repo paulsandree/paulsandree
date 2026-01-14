@@ -3,6 +3,7 @@
 
 <p align="left">
 
-[![My Skills](https://skillicons.dev/icons?i=html,css,javascript,typescript,react,nextjs,tailwindcss,angular,cs,dotnet,figma,nodejs,postgresql,postman,mysql,gitlab,github,git,githubactions,vercel,docker,aws,cypress,xd,vscode,rider,visualstudio&theme=dark&titles=true)]
+<img src="https://skillicons.dev/icons?i=html,css,javascript,typescript,react,nextjs,tailwindcss,angular,cs,dotnet,figma,nodejs,postgresql,postman,mysql,gitlab,github,git,githubactions,vercel,docker,aws,cypress,xd,vscode,rider,visualstudio&theme=dark&titles=true">
+
 
   
